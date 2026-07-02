@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Mandarin Smart</title>
+    <link rel="icon" type="image/png" href="images/logo2.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:wght@600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="fixed top-0 w-full backdrop-blur bg-white/80 border-b z-50">
+        <div class="max-w-7xl mx-auto flex justify-between items-center px-4 sm:px-6 py-4">
+            <h1 class="font-bold text-xl text-indigo-600">Mandarin Smart</h1>
+            <div class="hidden md:flex gap-8 text-sm lg:text-base">
+                <a href="#home" class="hover:text-indigo-600 transition">Home</a>
+                <a href="#features" class="hover:text-indigo-600 transition">Features</a>
+                <a href="#team" class="hover:text-indigo-600 transition">Team</a>
+                <a href="#contact" class="hover:text-indigo-600 transition">Contact</a>
+            </div>
+            <details class="md:hidden relative">
+                <summary class="list-none cursor-pointer rounded-full border border-slate-200 bg-white px-3 py-2 text-sm font-medium shadow-sm">Menu</summary>
+                <div class="absolute right-0 mt-2 w-40 rounded-2xl border border-slate-200 bg-white p-2 shadow-xl">
+                    <a href="#home" class="block rounded-xl px-3 py-2 text-sm hover:bg-slate-100">Home</a>
+                    <a href="#features" class="block rounded-xl px-3 py-2 text-sm hover:bg-slate-100">Features</a>
+                    <a href="#team" class="block rounded-xl px-3 py-2 text-sm hover:bg-slate-100">Team</a>
+                    <a href="#contact" class="block rounded-xl px-3 py-2 text-sm hover:bg-slate-100">Contact</a>
+                </div>
+            </details>
+        </div>
+    </nav>
+
+    <section id="home" class="hero pt-28 pb-16 px-4 sm:px-6">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-8 sm:gap-12 items-center">
+            <div>
+                <div class="hero-badge">
+                    <img src="images/logo2.png" alt="Mandarin Smart logo" class="hero-badge-logo">
+                    <span class="bg-indigo-100 text-indigo-600 px-4 py-1 rounded-full text-sm">Smart Event and User
+                        Coordination</span>
+                </div>
+                <h1 class="text-4xl sm:text-5xl mt-4 sm:mt-5 mb-4 sm:mb-5">MANDARIN SMART</h1>
+                <p class="text-slate-600 mb-6 sm:mb-8">Stay connected with the Mandarin club through Mandarin Smart! Events,
+                    notification and attendance now all in one place. Club records now easier than ever, no need for manual and tedious attendances!</p>
+                <a href="#features" class="bg-indigo-500 hover:bg-indigo-600 text-white px-8 py-3 rounded-full inline-block">Explore
+                    Features</a>
+            </div>
+            <div class="flex justify-center"><img src="images/mandarin_smart.png"
+                    class="phone rounded-[2rem] shadow-2xl object-cover"></div>
+        </div>
+    </section>
+
+    <section id="features" class="py-16 sm:py-24 bg-[#F2F4FF]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <h2 class="section-title">Features</h2>
+            <div class="feature-panel">
+                <div class="feature-copy">
+                    <h3 class="feature-title">Authentication and Authorization</h3>
+                    <p class="feature-description">Lets users register or log in as comittee member or student</p>
+                    <ul class="feature-list">
+                        <li>✓ Secure</li>
+                        <li>✓ Role-based Access </li>
+                        <li>✓ Password Reset Feature</li>
+                    </ul>
+                </div>
+                <div class="feature-media-wrapper flex justify-center">
+                    <div class="carousel-wrapper">
+                        <div class="carousel">
+                            <div class="carousel-slide active">
+                                <img src="images/register.png" alt="Register screen">
+                            </div>
+                            <div class="carousel-slide">
+                                <img src="images/reset_password.png" alt="Reset password screen">
+                            </div>
+                             <div class="carousel-slide">
+                                <img src="images/mandarin_smart.png" alt="Login screen">
+                            </div>
+                            <div class="carousel-controls">
+                                <button type="button" class="carousel-button carousel-prev" aria-label="Previous screenshot">❮</button>
+                                <button type="button" class="carousel-button carousel-next" aria-label="Next screenshot">❯</button>
+                            </div>
+                            <div class="carousel-dots"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="feature-panel">
+                <div class="feature-media-wrapper feature-media mx-auto">
+                    <div class="carousel-wrapper">
+                        <div class="carousel">
+                            <div class="carousel-slide active">
+                                <img src="images/comittee_manage_event.png" alt="Comittee manage event screenshot">
+                            </div>
+                             <div class="carousel-slide">
+                                <img src="images/comittee_manage_event2.png" alt="Committee manage event screenshot 2">
+                            </div>
+                             <div class="carousel-slide">
+                                <img src="images/register_event.png" alt="Reset password screen">
+                            </div>
+                            <div class="carousel-controls">
+                                <button type="button" class="carousel-button carousel-prev" aria-label="Previous screenshot">❮</button>
+                                <button type="button" class="carousel-button carousel-next" aria-label="Next screenshot">❯</button>
+                            </div>
+                            <div class="carousel-dots"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="feature-copy">
+                    <h3 class="feature-title">Event Management</h3>
+                    <p class="feature-description">Easily create, manage, and promote events as a club comittee member. Students can then register the created events to get it added to their upcoming schedule.</p>
+                    <ul class="feature-list">
+                        <li> <b>Comittee: </b></li>
+                        <li>✓ Centralized announcements instead of through social media, WhatsApp or email!</li>
+                        <li>✓ Assurance that no one will miss announcements due to them being centralized.</li>
+                        <li> <b>Student: </b></li>
+                        <li>✓ Easily view upcoming events and add to schedule.</li>
+                        <li>✓ Find all event details like time and venue in one place.</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="feature-panel">
+                <div class="feature-copy">
+                    <h3 class="feature-title">QR Attendance</h3>
+                    <p class="feature-description">Instanteneously create QRs for attendance for selected events, allowing students to check in by just scanning the QR throught the app</p>
+                    <ul class="feature-list">
+                        <li>✓ Instant QR creation</li>
+                        <li>✓ Quick and easy attendance tracking</li>
+                        <li>✓ Reduced paperwork and manual effort</li>
+                        <li>✓ Easy check in for students</li>
+                    </ul>
+                </div>
+                <div class="feature-media-wrapper flex justify-center">
+                    <div class="carousel-wrapper">
+                        <div class="carousel">
+                            <div class="carousel-slide active">
+                                <img src="images/generateqr.png" alt="generate QR screenshot">
+                            </div>
+                             <div class="carousel-slide">
+                                <img src="images/scanQr.png" alt="Scan QR screenshot">
+                            </div>
+                            <div class="carousel-controls">
+                                <button type="button" class="carousel-button carousel-prev" aria-label="Previous screenshot">❮</button>
+                                <button type="button" class="carousel-button carousel-next" aria-label="Next screenshot">❯</button>
+                            </div>
+                            <div class="carousel-dots"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="feature-panel">
+                <div class="feature-media-wrapper flex justify-center">
+                    <div class="carousel-wrapper">
+                        <div class="carousel">
+                            <div class="carousel-slide active">
+                                <img src="images/forum.png" alt="Forum screenshot">
+                            </div>
+                            <div class="carousel-controls">
+                                <button type="button" class="carousel-button carousel-prev" aria-label="Previous screenshot">❮</button>
+                                <button type="button" class="carousel-button carousel-next" aria-label="Next screenshot">❯</button>
+                            </div>
+                            <div class="carousel-dots"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="feature-copy">
+                    <h3 class="feature-title">Forum</h3>
+                    <p class="feature-description">Keep in touch with the club members by discussing events and more to grow the community spirit.</p>
+                    <ul class="feature-list">
+                        <li>✓ Community Growth</li>
+                        <li>✓ Easy Discussions</li>
+                        <li>✓ Information Exchange</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="feature-panel">
+                <div class="feature-copy">
+                    <h3 class="feature-title">Dashboard</h3>
+                    <p class="feature-description">For both comittee and student users, the dashboard is designed to be simple and easy to use to navigate to all other pages.</p>
+                    <ul class="feature-list">
+                        <li>✓ Simple</li>
+                        <li>✓ Intuitive</li>
+                        <li>✓ Comprehensive</li>
+                    </ul>
+                </div>
+                <div class="feature-media-wrapper flex justify-center">
+                    <div class="carousel-wrapper">
+                        <div class="carousel">
+                            <div class="carousel-slide active">
+                                <img src="images/comittee_dashboard.png" alt="comittee dashboard screenshot">
+                            </div>
+                             <div class="carousel-slide">
+                                <img src="images/comittee_dashboard2.png" alt="comittee dashboard screenshot">
+                            </div>
+                             <div class="carousel-slide">
+                                <img src="images/student_dashboard.png" alt="student dashboard screenshot">
+                            </div>
+                             <div class="carousel-slide">
+                                <img src="images/student_dashboard2.png" alt="student dashboard screenshot">
+                            </div>
+                            <div class="carousel-controls">
+                                <button type="button" class="carousel-button carousel-prev" aria-label="Previous screenshot">❮</button>
+                                <button type="button" class="carousel-button carousel-next" aria-label="Next screenshot">❯</button>
+                            </div>
+                            <div class="carousel-dots"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="feature-panel">
+                <div class="feature-media-wrapper flex justify-center">
+                    <div class="carousel-wrapper">
+                        <div class="carousel">
+                            <div class="carousel-slide active">
+                                <img src="images/edit_profile.png" alt="Edit Profile screenshot">
+                            </div>
+                             <div class="carousel-slide">
+                                <img src="images/accessibility.png" alt="Accessibility screenshot">
+                            </div>
+                            <div class="carousel-controls">
+                                <button type="button" class="carousel-button carousel-prev" aria-label="Previous screenshot">❮</button>
+                                <button type="button" class="carousel-button carousel-next" aria-label="Next screenshot">❯</button>
+                            </div>
+                            <div class="carousel-dots"></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="feature-copy">
+                    <h3 class="feature-title">More Features</h3>
+                    <p class="feature-description">We also have edit profile option for updating user information and accessibility settings to toggle dark mode and light mode, as well as change text size.</p>
+                    <ul class="feature-list">
+                        <li>✓ Update Information</li>
+                        <li>✓ Dark-Light Mode Toggle</li>
+                        <li>✓ Text Size Adjustment</li>
+                    </ul>
+                </div>
+            </div>
+    </section>
+    <section id="team" class="py-16 sm:py-24 px-4 sm:px-6">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="team-title">Meet the Team: Group 7 AMAZING</h2>
+            <div class="team-grid">
+                <div class="team-card">
+                    <img src="images/profile1.png" class="team-avatar">
+                    <h3 class="team-name">Chong Zu Wei</h3>
+                    <p class="team-role">Leader| Scrum Master| Product Owner</p>
+                </div>
+                <div class="team-card">
+                    <img src="images/profile2.png" class="team-avatar">
+                    <h3 class="team-name">Natasha Maisarah</h3>
+                    <p class="team-role">Team Member</p>
+                </div>
+                <div class="team-card">
+                    <img src="images/profile4.png" class="team-avatar">
+                    <h3 class="team-name">Teow Zi Xian</h3>
+                    <p class="team-role">Team Member</p>
+                </div>
+                <div class="team-card">
+                    <img src="images/profile3.png" class="team-avatar">
+                    <h3 class="team-name">Arinah Filzah</h3>
+                    <p class="team-role">Team Member</p>
+                </div>
+                <div class="team-card">
+                    <img src="images/profile5.png" class="team-avatar">
+                    <h3 class="team-name">Taqia Tahmida</h3>
+                    <p class="team-role">Team Member</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="contact" class="py-16 sm:py-24 bg-[#F6F8FF] text-center px-4 sm:px-6">
+        <h2 class="contact-title">Contact Us</h2>
+        <p class="contact-subtitle">MAP SECTION 02 GROUP 7</p>
+        <p class="contact-handle">email: taqia@graduate.utm.my</p>
+    </section>
+    <footer class="bg-[#E7E9FF] py-8 text-center text-slate-600">© 2026 Mandarin Smart. All rights reserved.</footer>
+
+    <script defer src="script.js"></script>
+</body>
+</html>
